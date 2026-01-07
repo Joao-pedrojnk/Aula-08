@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aula 08 - Bootstrap</title>
+    <!--link do css do projeto-->
+    
+    <!--link do bootstrap-->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <!--link dos icones do boostrap-->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="container">
+     <nav Class="navbar navbar-expand-lg navbar-dark bg-primary">
+        <a class="navbar-brand" href="#">
+            <i class="bi bi-bootstrap-fill"></i> Bootstrap app
+
+         </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="amenu">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="menu">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item">
+                    <a class="nav-link active" href="#">Início</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#">Carros</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#">Cadastro</a>
+            
+            </ul>
+        </div>
+
+    </nav>
+
+    <section Class="mb-5">
+        <h2 class="text-center">Sistema de Grid</h2>
+        <div class="row">
+            <div class="col-md-4">
+                <div class="box text-center">
+                    <i class="bi bi-phone fs-1 text-primary"></i>
+                    <h5>Responsivo</h5>
+                    <p>Adaptação de diferentes dispositivos</p>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="box text-center">
+                    <i class="bi bi-grid-3x3-gap fs-1 text-primary"></i>
+                    <h5>Grid</h5>
+                    <p>Para dividir a tela em colunas dentro da guia</p>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="box text-center">
+                    <i class="bi bi-speedometer2 fs-1 text-primary"></i>
+                    <h5>fácil de usar</h5>
+                    <p>Componentes prontos para usar em seus projetos</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="mb-5">
+        <h2 class="text-center">cards no bootstrap</h2>
+        <div class="row">
+            <div class="col-md-4">
+            <div class="card shadow">
+                <img src="img/carros.jpeg" alt="Carros" class="card-img-top">
+                <h5 class="card-title">Carro01</h5>
+                <p class="card-text">Exemplo de Card Responsivo</p>
+                <a href="#" class="btn btn-sucsess">Comprar</a>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="card shadow">
+                <img src="img/carros.jpeg" alt="Carros" class="card-img-top">
+                <h5 class="card-title">Carro02</h5>
+                <p class="card-text">Exemplo de Card Responsivo</p>
+                <a href="#" class="btn btn-sucsess">Comprar</a>
+            </div>
+        </div>
+            <div class="col-md-4">
+            <div class="card shadow">
+                <img src="img/carros.jpeg" alt="Carros" class="card-img-top">
+                <h5 class="card-title">Carro03</h5>
+                <p class="card-text">Exemplo de Card Responsivo</p>
+                <a href="#" class="btn btn-sucsess">Comprar</a>
+            </div>
+        </div>
+    </section>
+    
+    <section>
+        <h2 class="text-center">Tabela responsiva</h2>
+        <div class="table-responsive">
+            <table class="table table-bordered table-rover align-middle">
+                <thead class="table-dark">
+                    <tr>
+                        <th>ID</th>
+                        <th>Nome</th>
+                        <th>Status</th>
+                        <th>Ação</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>1</td>
+                        <td>Maria</td>
+                        <td><span class="badge bg-success">Ativo</span></td>
+                        <td>
+                            <button class="btn btn-sm btn-primary">
+                                <i class="bi bi-pencil"></i>
+                            </button>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>2</td>
+                        <td>Carlos</td>
+                        <td><span class="badge bg-danger">Inativo</span></td>
+                        <td>
+                            <button class="btn btn-sm btn-danger">
+                                <i class="bi bi-trash"></i>
+                            </button>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+    <footer class="bg-drak">
+        <p>Feito pela turma de Programador Front-End com IA</p>
+    </footer>
+   </div>
+
+    <!--script do bootstrap-->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</body>
+</html>

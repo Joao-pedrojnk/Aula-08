@@ -1,0 +1,8 @@
+.container {
+    background-color: rgb(100, 111, 237);
+}
+
+.box {
+    background-color: white;
+    border: 1px solid rgb(186, 186, 186);
+}
